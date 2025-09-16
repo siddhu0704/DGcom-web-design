@@ -19,4 +19,4 @@
 - Font Awesome  
 
 ## Demo
-[Click Here to View Demo](YOUR_DEMO_LINK_HERE)
+[Click Here to View Demo](https://siddhu0704.github.io/DGcom-web-design/)
